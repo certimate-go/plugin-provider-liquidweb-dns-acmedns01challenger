@@ -1,0 +1,24 @@
+{
+  "schemaVersion": "form/v1",
+  "provider": "liquidweb-dns",
+  "category": "apply",
+  "schema": {
+    "columns": [
+      {
+        "name": "lwapiZone",
+        "valueType": "text",
+        "labelKey": "plugin.liquidweb-dns.config.lwapiZone"
+      },
+      {
+        "name": "lwapiUrl",
+        "valueType": "text",
+        "labelKey": "plugin.liquidweb-dns.config.lwapiUrl"
+      },
+      {
+        "name": "lwapiHttpTimeout",
+        "valueType": "number",
+        "labelKey": "plugin.liquidweb-dns.config.lwapiHttpTimeout"
+      }
+    ]
+  }
+}

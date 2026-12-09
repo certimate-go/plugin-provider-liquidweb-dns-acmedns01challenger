@@ -1,0 +1,14 @@
+{
+  "version": "0.1.0",
+  "provider_type": "liquidweb-dns",
+  "access_provider_type": "liquidweb-dns",
+  "capability": "dns",
+  "protocol_version": 4,
+  "binary": "liquidweb-dns.exe",
+  "icon": "icon.png",
+  "usages": [
+    "dns"
+  ],
+  "display_name_key": "plugin.liquidweb-dns.name",
+  "description": "ACME DNS-01 via Liquid Web."
+}

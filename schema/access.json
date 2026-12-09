@@ -1,0 +1,20 @@
+{
+  "schemaVersion": "form/v1",
+  "provider": "liquidweb-dns",
+  "category": "access",
+  "schema": {
+    "columns": [
+      {
+        "name": "lwapiUsername",
+        "valueType": "text",
+        "labelKey": "plugin.liquidweb-dns.access.lwapiUsername"
+      },
+      {
+        "name": "lwapiPassword",
+        "valueType": "secret",
+        "labelKey": "plugin.liquidweb-dns.access.lwapiPassword",
+        "secret": true
+      }
+    ]
+  }
+}

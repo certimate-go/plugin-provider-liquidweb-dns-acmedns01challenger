@@ -1,0 +1,9 @@
+{
+  "plugin.liquidweb-dns.name": "Liquid Web",
+  "plugin.liquidweb-dns.description": "ACME DNS-01 via Liquid Web.",
+  "plugin.liquidweb-dns.access.lwapiUsername": "Liquid Web API Username",
+  "plugin.liquidweb-dns.access.lwapiPassword": "Liquid Web API Password",
+  "plugin.liquidweb-dns.config.lwapiZone": "DNS Zone",
+  "plugin.liquidweb-dns.config.lwapiUrl": "Liquid Web API endpoint",
+  "plugin.liquidweb-dns.config.lwapiHttpTimeout": "API request timeout in seconds"
+}
